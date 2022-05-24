@@ -5,8 +5,3 @@ Here, we shall provide
 - All the cool GUI applications that we build and their source code using DelphiFMX.
 
 Contributions for Tutorial updates and any cool GUI applications you build with the DelphiFMX package are welcome and greatly appreciated. Please open a pull request to do the same.
-
-
-Thanks,
-
-Embarcadero Python-Dev Team.
