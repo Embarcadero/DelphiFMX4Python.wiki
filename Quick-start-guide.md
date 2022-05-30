@@ -1,6 +1,12 @@
 
 # Quick Start Guide 1: Testing the Install
 
+Check out the free [eBook and styles bundle](https://embt.co/PythonGUIBundle) with 29 custom styles and 50 pages of content.
+ <a href="https://embt.co/PythonGUIBundle"><img alt="Download the free eBook and Python styles bundle." width="750" src="https://github.com/Embarcadero/PythonFMXBuilder/blob/main/images/30_Banner_Ebook_GGetting Started with Python GUI_830x256.jpg"></a>
+
+
+***
+
 After installing `delphifmx` library using `pip`, let's enter the Python REPL to understand a few essential things. Python has a predefined `dir()` function that lists available names in the local scope. So, before importing anything, let's check the available names using the `dir()` function.
 
 ```bash
@@ -287,3 +293,8 @@ In the above lines of code, we created a list box using the `ListBox` instance. 
 ```
 
 For all the events along with `OnClick`, the `Form` automatically sends a single argument (`Sender` here, but this can be any name). We can add a task to the list box by typing anything into the text box and pressing the `Add Task` button. DelphiFMX library-based GUIs support tab controls too, where you can also navigate from one component to another using the tab key. So you can press Tab on the keyboard, and when the `Add Task` button gets highlighted, you can press Enter/Return to fire its event. We add text from the text box to the list box using the `Add()` method under Items under `ListBox` instance. We delete the earlier added events on a first-come, first-serve basis by pressing the `Delete Task` button.
+
+***
+
+Check out the free [eBook and styles bundle](https://embt.co/PythonGUIBundle) with 29 custom styles and 50 pages of content.
+ <a href="https://embt.co/PythonGUIBundle"><img alt="Download the free eBook and Python styles bundle." width="750" src="https://github.com/Embarcadero/PythonFMXBuilder/blob/main/images/30_Banner_Ebook_GGetting Started with Python GUI_830x256.jpg"></a>
