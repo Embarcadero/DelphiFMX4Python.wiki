@@ -91,7 +91,7 @@
    - TCustomPrototypeBindSource
       - TPrototypeBindSource
                      
-### FMX.Bind.Navigator
+### Fmx.Bind.Navigator
    - TFMXBindNavigateAction
       - TFMXBindNavigateApplyUpdates
       - TFMXBindNavigateFirst
